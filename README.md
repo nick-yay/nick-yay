@@ -29,7 +29,7 @@
 > Personal finance control API. JWT auth, Flyway migrations, layered architecture with security config from scratch.
 > `#springsecurity` `#jwt` `#flyway` `#postgresql`
 
-**cardápio digital** `in progress`
+**[cardápio digital](https://github.com/nick-yay/cardapio-docker)** `in progress`
 > Fullstack menu app — first contact with frontend. React consuming a REST API via Axios, product listing and form submission.
 > `#react` `#axios` `#restapi` `#hooks`
 
