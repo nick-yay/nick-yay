@@ -7,13 +7,15 @@
 
 ### stack
 
-![Java](https://img.shields.io/badge/java_21-E6F1FB?style=flat&labelColor=E6F1FB&color=E6F1FB&logoColor=0C447C&logo=openjdk&label=java+21&fontColor=0C447C)
-![Spring Boot](https://img.shields.io/badge/spring_boot-EAF3DE?style=flat&logo=springboot&logoColor=27500A&label=spring+boot&labelColor=EAF3DE&color=EAF3DE)
-![Spring Security](https://img.shields.io/badge/spring_security-EAF3DE?style=flat&logo=springsecurity&logoColor=27500A&label=spring+security&labelColor=EAF3DE&color=EAF3DE)
-![PostgreSQL](https://img.shields.io/badge/postgresql-FAEEDA?style=flat&logo=postgresql&logoColor=633806&label=postgresql&labelColor=FAEEDA&color=FAEEDA)
-![Git](https://img.shields.io/badge/git-EEEDFE?style=flat&logo=git&logoColor=3C3489&label=git&labelColor=EEEDFE&color=EEEDFE)
-![Flyway](https://img.shields.io/badge/flyway-EEEDFE?style=flat&logo=flyway&logoColor=3C3489&label=flyway&labelColor=EEEDFE&color=EEEDFE)
-![React](https://img.shields.io/badge/react_(learning)-F1EFE8?style=flat&logo=react&logoColor=444441&label=react+%28learning%29&labelColor=F1EFE8&color=F1EFE8)
+![Java](https://img.shields.io/badge/java_21-0C447C?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/spring_boot-27500A?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/spring_security-27500A?style=flat&logo=springsecurity&logoColor=white)
+![JPA](https://img.shields.io/badge/jpa_hibernate-633806?style=flat&logo=hibernate&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-633806?style=flat&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/git-3C3489?style=flat&logo=git&logoColor=white)
+![Flyway](https://img.shields.io/badge/flyway-3C3489?style=flat&logo=flyway&logoColor=white)
+![Postman](https://img.shields.io/badge/postman-3C3489?style=flat&logo=postman&logoColor=white)
+![React](https://img.shields.io/badge/react_(learning)-444441?style=flat&logo=react&logoColor=white)
 
 ---
 
