@@ -22,9 +22,9 @@ I build APIs with Java and Spring Boot, and I'm learning React to explore the fu
 REST API for managing books and authors, with validation, DTOs, and Docker support.  
 `java 21` `spring boot` `postgresql` `docker`
 
-**[finance manager](https://github.com/nick-yay/finance_manager)**  
-Personal finance API exploring JWT authentication, database migrations, and layered architecture.  
-`spring security` `jwt` `flyway` `postgresql`
+**[tavernquest](https://github.com/nick-yay/TavernQuest)** `in progress`  
+A backend project for adventurers and missions, built with a layered architecture.  
+`java 21` `spring boot` `spring data jpa` `postgresql`
 
 **cardápio digital** · [frontend](https://github.com/nick-yay/cardapio-frontend) · [backend](https://github.com/nick-yay/cardapio-backend) · [docker setup](https://github.com/nick-yay/cardapio-docker)  
 A full-stack menu app for listing and adding products, with a React interface and REST API.  
